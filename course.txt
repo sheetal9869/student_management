@@ -1,0 +1,5 @@
+course information
+
+course name : devops
+course fee : 50k
+course validity : 1year
