@@ -1,0 +1,5 @@
+marks information
+
+passing marks : 50%
+
+original marks : 70%
